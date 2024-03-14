@@ -17,7 +17,6 @@ Some additional work with HTML, CSS and Javascript and the model front-end looks
   - App is running at ```http://127.0.0.1:5000/```
 
 **Dataset**
-
 <pre>
 Dataset Name : Chest X-Ray Images (Pneumonia)
 Dataset Link : https://www.kaggle.com/paultimothymooney/chest-xray-pneumonia
